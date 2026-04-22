@@ -1,0 +1,39 @@
+.navbar-nav {
+  @apply fixed w-full z-50 transition-all duration-300;
+}
+
+.navbar-scrolled {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  @apply py-3 shadow-lg;
+}
+
+.navbar-transparent {
+  @apply bg-transparent py-5;
+}
+
+.nav-link {
+  @apply text-sm font-medium tracking-wide transition-colors duration-200 text-charcoal hover:text-oak-500;
+}
+
+.nav-button {
+  @apply bg-charcoal text-white px-8 py-2.5 rounded-full text-sm font-bold hover:bg-oak-500 transition-all duration-300 shadow-sm active:scale-95 inline-block text-center;
+}
+
+.logo-text {
+  @apply text-xl font-serif font-bold tracking-tight text-charcoal;
+}
+
+.logo-accent {
+  @apply text-oak-500;
+}
+
+.mobile-menu-link {
+  @apply block px-3 py-4 text-base font-medium text-charcoal hover:bg-oak-100 rounded-xl transition-colors;
+}
+
+.mobile-cta {
+  @apply w-full bg-charcoal text-white px-3 py-4 rounded-xl text-base font-bold mt-4 inline-block text-center;
+}

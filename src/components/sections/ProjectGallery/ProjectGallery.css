@@ -1,0 +1,51 @@
+.gallery-main {
+  @apply py-24 bg-oak-50;
+}
+
+.gallery-label {
+  @apply text-sm font-bold tracking-[0.3em] text-oak-500 uppercase mb-3;
+}
+
+.gallery-title {
+  @apply text-4xl md:text-5xl font-serif font-bold text-charcoal leading-tight;
+}
+
+.gallery-description {
+  @apply text-charcoal/60 max-w-md;
+}
+
+.project-card {
+  @apply relative overflow-hidden rounded-3xl bg-charcoal aspect-[4/3];
+}
+
+.project-image {
+  @apply w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-100;
+}
+
+.project-overlay {
+  @apply absolute inset-0 bg-gradient-to-t from-charcoal/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300;
+}
+
+.project-info {
+  @apply absolute bottom-0 left-0 right-0 p-8 translate-y-4 group-hover:translate-y-0 transition-transform duration-300;
+}
+
+.project-category {
+  @apply text-oak-300 text-xs font-bold uppercase tracking-widest mb-1;
+}
+
+.project-title {
+  @apply text-white text-2xl font-serif font-bold;
+}
+
+.project-icon {
+  @apply bg-white/10 backdrop-blur-md p-3 rounded-full text-white transform scale-0 group-hover:scale-100 transition-transform duration-300 delay-100;
+}
+
+.gallery-cta {
+  @apply mt-16 text-center;
+}
+
+.gallery-btn-text {
+  @apply inline-flex items-center space-x-2 text-charcoal font-bold border-b-2 border-oak-500 pb-1 hover:text-oak-500 transition-colors;
+}

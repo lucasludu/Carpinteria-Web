@@ -1,0 +1,31 @@
+.footer-main {
+  @apply bg-charcoal text-white py-16 px-4 sm:px-6 lg:px-8;
+}
+
+.footer-logo-text {
+  @apply text-xl font-serif font-bold tracking-tight text-white mb-4;
+}
+
+.footer-logo-accent {
+  @apply text-oak-500;
+}
+
+.footer-description {
+  @apply text-gray-400 max-w-md mb-8 leading-relaxed;
+}
+
+.footer-heading {
+  @apply text-sm font-bold uppercase tracking-widest text-oak-500 mb-6;
+}
+
+.footer-link {
+  @apply text-gray-300 hover:text-white transition-colors duration-200 block mb-3;
+}
+
+.footer-bottom {
+  @apply border-t border-gray-800 pt-8 mt-8 flex flex-col md:flex-row justify-between items-center gap-4;
+}
+
+.footer-copy {
+  @apply text-gray-500 text-sm;
+}

@@ -1,0 +1,43 @@
+.hero-main {
+  @apply relative h-screen flex items-center overflow-hidden;
+}
+
+.hero-bg {
+  @apply absolute inset-0 z-0;
+}
+
+.hero-overlay {
+  @apply absolute inset-0 bg-gradient-to-r from-white/90 via-white/50 to-transparent;
+}
+
+.hero-content {
+  @apply relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full;
+}
+
+.hero-badge {
+  @apply inline-block py-1 px-3 rounded-full bg-oak-100 text-oak-700 text-xs font-bold tracking-widest uppercase mb-4;
+}
+
+.hero-title {
+  @apply text-5xl md:text-7xl font-serif font-bold text-charcoal leading-[1.1] mb-6;
+}
+
+.hero-accent {
+  @apply text-oak-500;
+}
+
+.hero-description {
+  @apply text-lg text-charcoal/70 mb-10 leading-relaxed max-w-lg;
+}
+
+.hero-btn-primary {
+  @apply flex items-center justify-center bg-charcoal text-white px-10 py-4 rounded-full font-bold hover:bg-oak-500 transition-all duration-300 shadow-xl;
+}
+
+.hero-btn-secondary {
+  @apply flex items-center justify-center bg-[#E6E0D4] text-charcoal px-10 py-4 rounded-full font-bold hover:bg-[#D4C9B3] transition-all duration-300 shadow-sm;
+}
+
+.hero-scroll-indicator {
+  @apply absolute bottom-10 left-1/2 -translate-x-1/2 z-10 hidden md:block;
+}
